@@ -1,0 +1,25 @@
+{
+  "name": "rota-euro",
+  "owner": {
+    "name": "Ecomm Global - Rota Euro"
+  },
+  "description": "Catálogo do Ecomm Global - Rota Euro: o Guia (gratuito) e os módulos.",
+  "plugins": [
+    {
+      "name": "guia",
+      "description": "Prepara a pasta das lojas, cria a Ficha, mostra onde cada loja está na trilha e conduz o próximo passo. Gratuito.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-guia.git"
+      }
+    },
+    {
+      "name": "base",
+      "description": "Padrões por tipo de loja, pastas de país e aplicativos sugeridos. Acompanha qualquer módulo.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-base.git"
+      }
+    }
+  ]
+}
