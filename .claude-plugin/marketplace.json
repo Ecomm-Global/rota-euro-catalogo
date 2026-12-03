@@ -44,6 +44,14 @@
         "source": "url",
         "url": "https://github.com/Ecomm-Global/rota-euro-produtos.git"
       }
+    },
+    {
+      "name": "operacao",
+      "description": "Cuida da loja depois que ela vende: liga o fornecedor, pede a cotação na primeira venda de cada produto, troca o custo estimado pelo real, acompanha os envios e prepara as respostas do atendimento como rascunho para você enviar.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-operacao.git"
+      }
     }
   ]
 }
