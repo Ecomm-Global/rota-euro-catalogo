@@ -28,6 +28,14 @@
         "source": "url",
         "url": "https://github.com/Ecomm-Global/rota-euro-loja.git"
       }
+    },
+    {
+      "name": "minerador",
+      "description": "Analisa de um a cinco produtos trazidos do site do minerador e entrega a folha de análise de cada um. Acompanha a assinatura do minerador e funciona antes de existir loja.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-minerador.git"
+      }
     }
   ]
 }
