@@ -60,6 +60,14 @@
         "source": "url",
         "url": "https://github.com/Ecomm-Global/rota-euro-criativos.git"
       }
+    },
+    {
+      "name": "trafego",
+      "description": "Cuida dos anúncios da loja: liga a medição e confere a compra de teste, monta o plano de campanha pelo método do curso e cria a campanha pausada, lê os números toda semana ao lado da conta do produto e propõe o plano do mês.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-trafego.git"
+      }
     }
   ]
 }
