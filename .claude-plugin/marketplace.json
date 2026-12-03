@@ -36,6 +36,14 @@
         "source": "url",
         "url": "https://github.com/Ecomm-Global/rota-euro-minerador.git"
       }
+    },
+    {
+      "name": "produtos",
+      "description": "Cadastra o produto em rascunho a partir de uma página de referência, com texto próprio e fotos sem marca de terceiros, e monta a ficha de oferta e as ofertas: cupom, desconto por quantidade e kit.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-produtos.git"
+      }
     }
   ]
 }
