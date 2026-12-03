@@ -52,6 +52,14 @@
         "source": "url",
         "url": "https://github.com/Ecomm-Global/rota-euro-operacao.git"
       }
+    },
+    {
+      "name": "criativos",
+      "description": "Faz as peças de anúncio de um produto: lê o que o concorrente anuncia, monta a matriz de peças com você, produz e monta imagens e vídeos nos formatos do Google e da Meta e escreve os textos, iguais ao que a página promete.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-criativos.git"
+      }
     }
   ]
 }
