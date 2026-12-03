@@ -20,6 +20,14 @@
         "source": "url",
         "url": "https://github.com/Ecomm-Global/rota-euro-base.git"
       }
+    },
+    {
+      "name": "loja",
+      "description": "Monta a loja no padrão do tipo de loja e do país, cuida do tema com prévia, conduz o e-mail da loja e faz a conferência de lançamento.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-loja.git"
+      }
     }
   ]
 }
