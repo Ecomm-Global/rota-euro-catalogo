@@ -68,6 +68,22 @@
         "source": "url",
         "url": "https://github.com/Ecomm-Global/rota-euro-trafego.git"
       }
+    },
+    {
+      "name": "curso",
+      "description": "Pacote de quem tem o curso: instala de uma vez o Guia, a Base, a Loja e os Produtos.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-curso.git"
+      }
+    },
+    {
+      "name": "completo",
+      "description": "Pacote completo: instala de uma vez o Guia, a Base e todos os módulos (Loja, Produtos, Minerador, Operação, Criativos e Tráfego).",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ecomm-Global/rota-euro-completo.git"
+      }
     }
   ]
 }
